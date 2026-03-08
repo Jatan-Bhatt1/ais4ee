@@ -1,0 +1,5094 @@
+{
+  "categories": [
+    {
+      "id": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "name": "Arm",
+      "description": "X-ray images of arm bones and joints",
+      "color": "#3B82F6",
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "name": "Brain",
+      "description": "CT and MRI brain scans",
+      "color": "#8B5CF6",
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "e7ee9385-776e-4372-973d-790be310d53b",
+      "name": "Chest",
+      "description": "AP and lateral chest radiographs",
+      "color": "#EC4899",
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "4a93d221-581e-4444-a42d-261acce90bac",
+      "name": "Dental",
+      "description": "Panoramic & bitewing dental radiographs",
+      "color": "#10B981",
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "name": "Foot",
+      "description": "X-ray images of foot and ankle",
+      "color": "#F59E0B",
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "name": "Fracture",
+      "description": "Bone fractures across various regions",
+      "color": "#EF4444",
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "name": "Hand",
+      "description": "X-ray images of hand and wrist bones",
+      "color": "#06B6D4",
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "name": "Knee X-Ray",
+      "description": "Knee joint radiographs",
+      "color": "#F97316",
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "name": "Skull",
+      "description": "Skull and cranial X-ray images",
+      "color": "#14B8A6",
+      "createdAt": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "name": "Spine X-Ray",
+      "description": "Cervical, thoracic, and lumbar spine images",
+      "color": "#6366F1",
+      "createdAt": "2025-01-15T08:00:00Z"
+    }
+  ],
+  "images": [
+    {
+      "id": "557e3f13-40c7-48bf-8160-338dfa3998a9",
+      "filename": "arm_001.png",
+      "originalName": "arm_001.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 117144,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.892Z",
+      "filepath": "/uploads/arm_001.png"
+    },
+    {
+      "id": "f26f9cc8-1ca6-419c-8c37-d40f0a9d68d0",
+      "filename": "arm_002.png",
+      "originalName": "arm_002.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 81912,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.893Z",
+      "filepath": "/uploads/arm_002.png"
+    },
+    {
+      "id": "1b7fb6c5-0e8b-4283-9ece-d2e40c3ae29f",
+      "filename": "arm_003.png",
+      "originalName": "arm_003.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 86910,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.894Z",
+      "filepath": "/uploads/arm_003.png"
+    },
+    {
+      "id": "7a6c7cf3-b1c7-4f9a-9da3-44f8aff40c74",
+      "filename": "arm_004.png",
+      "originalName": "arm_004.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 121945,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.894Z",
+      "filepath": "/uploads/arm_004.png"
+    },
+    {
+      "id": "cff023b3-5016-48ce-813d-af5e1f27b304",
+      "filename": "arm_005.png",
+      "originalName": "arm_005.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 184338,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.894Z",
+      "filepath": "/uploads/arm_005.png"
+    },
+    {
+      "id": "78443ff3-1c9d-4164-80df-9dcaa85d587f",
+      "filename": "arm_006.png",
+      "originalName": "arm_006.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 193900,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.894Z",
+      "filepath": "/uploads/arm_006.png"
+    },
+    {
+      "id": "45e76a83-a092-4958-979a-4099de202ab7",
+      "filename": "arm_007.png",
+      "originalName": "arm_007.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 181053,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.894Z",
+      "filepath": "/uploads/arm_007.png"
+    },
+    {
+      "id": "f89e92b9-9d35-496c-b188-e81f162c05b3",
+      "filename": "arm_008.png",
+      "originalName": "arm_008.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 76512,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.894Z",
+      "filepath": "/uploads/arm_008.png"
+    },
+    {
+      "id": "3e330a5d-a07e-4c09-a69f-ee1dcb75d48e",
+      "filename": "arm_009.png",
+      "originalName": "arm_009.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 162815,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.894Z",
+      "filepath": "/uploads/arm_009.png"
+    },
+    {
+      "id": "0b965fb0-58fc-44cf-aece-b76b95beb2d7",
+      "filename": "arm_010.png",
+      "originalName": "arm_010.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 123504,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.894Z",
+      "filepath": "/uploads/arm_010.png"
+    },
+    {
+      "id": "c5efc751-f67a-4781-b3a9-b8db94d408cc",
+      "filename": "arm_011.png",
+      "originalName": "arm_011.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 149815,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.894Z",
+      "filepath": "/uploads/arm_011.png"
+    },
+    {
+      "id": "336d66b6-e210-416d-8454-0066781f5dc2",
+      "filename": "arm_012.png",
+      "originalName": "arm_012.png",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 92398,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.894Z",
+      "filepath": "/uploads/arm_012.png"
+    },
+    {
+      "id": "0b0fa9ba-d896-4158-ab96-d288953b682e",
+      "filename": "arm_013.jpg",
+      "originalName": "arm_013.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 37000,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.894Z",
+      "filepath": "/uploads/arm_013.jpg"
+    },
+    {
+      "id": "041c8967-fe1d-4e5b-872f-3be186b06e6f",
+      "filename": "arm_014.jpg",
+      "originalName": "arm_014.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 45322,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.894Z",
+      "filepath": "/uploads/arm_014.jpg"
+    },
+    {
+      "id": "be73175e-94b3-493e-807e-5f36b3e988d5",
+      "filename": "arm_015.jpg",
+      "originalName": "arm_015.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 70632,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.894Z",
+      "filepath": "/uploads/arm_015.jpg"
+    },
+    {
+      "id": "bc54ad89-1f87-4523-ac20-ac3f64231ee0",
+      "filename": "arm_016.jpg",
+      "originalName": "arm_016.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 31890,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.894Z",
+      "filepath": "/uploads/arm_016.jpg"
+    },
+    {
+      "id": "f1c8f53a-ed09-43ec-9407-f8dc681834e6",
+      "filename": "arm_017.jpg",
+      "originalName": "arm_017.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 71832,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.894Z",
+      "filepath": "/uploads/arm_017.jpg"
+    },
+    {
+      "id": "666ae86a-f0c1-46ea-9e62-e516b003a983",
+      "filename": "arm_018.jpg",
+      "originalName": "arm_018.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 51924,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.894Z",
+      "filepath": "/uploads/arm_018.jpg"
+    },
+    {
+      "id": "f344c20b-24a5-40b9-a579-0c2605975fa2",
+      "filename": "arm_019.jpg",
+      "originalName": "arm_019.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 22698,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.894Z",
+      "filepath": "/uploads/arm_019.jpg"
+    },
+    {
+      "id": "9894edec-a32b-4be4-a649-564a398737dc",
+      "filename": "arm_020.jpg",
+      "originalName": "arm_020.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 25818,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.894Z",
+      "filepath": "/uploads/arm_020.jpg"
+    },
+    {
+      "id": "974155d1-d030-4c67-a66b-82a4455d0ebf",
+      "filename": "arm_021.jpg",
+      "originalName": "arm_021.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 24948,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.894Z",
+      "filepath": "/uploads/arm_021.jpg"
+    },
+    {
+      "id": "e03859f2-8210-4a14-9fbc-71c2eb351477",
+      "filename": "arm_022.jpg",
+      "originalName": "arm_022.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 36880,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.894Z",
+      "filepath": "/uploads/arm_022.jpg"
+    },
+    {
+      "id": "9c6ff9d0-f2e4-4cd7-b74d-fa1602e4b58e",
+      "filename": "arm_023.jpg",
+      "originalName": "arm_023.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 13990,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.894Z",
+      "filepath": "/uploads/arm_023.jpg"
+    },
+    {
+      "id": "7554a510-a107-4218-91ba-33727a3c136f",
+      "filename": "arm_024.jpg",
+      "originalName": "arm_024.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 17975,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.894Z",
+      "filepath": "/uploads/arm_024.jpg"
+    },
+    {
+      "id": "870c9006-54e5-41bc-86df-f2cf3b0f92ba",
+      "filename": "arm_025.jpg",
+      "originalName": "arm_025.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 22890,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.894Z",
+      "filepath": "/uploads/arm_025.jpg"
+    },
+    {
+      "id": "dc0c2466-3697-4d5f-a779-691eec8ebc04",
+      "filename": "arm_026.jpg",
+      "originalName": "arm_026.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 26597,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.894Z",
+      "filepath": "/uploads/arm_026.jpg"
+    },
+    {
+      "id": "2a1ae46c-b985-4682-910d-627b32374b5b",
+      "filename": "arm_027.jpg",
+      "originalName": "arm_027.jpg",
+      "categoryId": "a95927ab-94a6-4321-9300-526bf35f1ac6",
+      "categoryName": "Arm",
+      "tags": [
+        "arm",
+        "X-ray"
+      ],
+      "size": 20772,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.894Z",
+      "filepath": "/uploads/arm_027.jpg"
+    },
+    {
+      "id": "ffdfef98-0a13-41d1-a767-b59e82fbd37f",
+      "filename": "brain_01.jpg",
+      "originalName": "brain_01.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 40036,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.894Z",
+      "filepath": "/uploads/brain_01.jpg"
+    },
+    {
+      "id": "636f5ee6-a724-4d08-9bef-320833eaba7f",
+      "filename": "brain_02.jpg",
+      "originalName": "brain_02.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 28894,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.894Z",
+      "filepath": "/uploads/brain_02.jpg"
+    },
+    {
+      "id": "95014b5f-4ac6-4143-9d78-76aa541115a6",
+      "filename": "brain_03.jpg",
+      "originalName": "brain_03.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 34857,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.894Z",
+      "filepath": "/uploads/brain_03.jpg"
+    },
+    {
+      "id": "10a6bb19-55c0-4dfa-8847-83dde6d0ffa4",
+      "filename": "brain_04.jpg",
+      "originalName": "brain_04.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 36572,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.894Z",
+      "filepath": "/uploads/brain_04.jpg"
+    },
+    {
+      "id": "4cdc6082-2789-41fb-9601-4025ea23073f",
+      "filename": "brain_05.jpg",
+      "originalName": "brain_05.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 39383,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.894Z",
+      "filepath": "/uploads/brain_05.jpg"
+    },
+    {
+      "id": "4850e9f1-e4d5-4e65-aee0-fc00f586ce08",
+      "filename": "brain_06.jpg",
+      "originalName": "brain_06.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 28264,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.894Z",
+      "filepath": "/uploads/brain_06.jpg"
+    },
+    {
+      "id": "9d7a184b-d593-4a9b-acec-d735c3dea3ad",
+      "filename": "brain_07.jpg",
+      "originalName": "brain_07.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 26733,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.894Z",
+      "filepath": "/uploads/brain_07.jpg"
+    },
+    {
+      "id": "fc36604c-b6b5-49cb-bf75-c9cc50297036",
+      "filename": "brain_08.jpg",
+      "originalName": "brain_08.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 27278,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.894Z",
+      "filepath": "/uploads/brain_08.jpg"
+    },
+    {
+      "id": "a48ee5b1-9639-4bba-915b-23ec417c2bbc",
+      "filename": "brain_09.jpg",
+      "originalName": "brain_09.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 30220,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.894Z",
+      "filepath": "/uploads/brain_09.jpg"
+    },
+    {
+      "id": "1e893b20-d335-473e-8fbc-62921092bc4a",
+      "filename": "brain_11.jpg",
+      "originalName": "brain_11.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 29838,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.894Z",
+      "filepath": "/uploads/brain_11.jpg"
+    },
+    {
+      "id": "e0dbc79d-64b2-4f6d-85ed-65ee5d367c49",
+      "filename": "brain_12.jpg",
+      "originalName": "brain_12.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 31030,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.894Z",
+      "filepath": "/uploads/brain_12.jpg"
+    },
+    {
+      "id": "7afc98f8-4d41-4fe8-a72e-aa93f1ea1438",
+      "filename": "brain_13.jpg",
+      "originalName": "brain_13.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 30291,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.894Z",
+      "filepath": "/uploads/brain_13.jpg"
+    },
+    {
+      "id": "a668e7a5-60f5-4284-8c22-de593ab2b4ef",
+      "filename": "brain_14.jpg",
+      "originalName": "brain_14.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 32564,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.894Z",
+      "filepath": "/uploads/brain_14.jpg"
+    },
+    {
+      "id": "cf9166e7-2801-413f-8886-fca72ae9254d",
+      "filename": "brain_16.jpg",
+      "originalName": "brain_16.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 25288,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.894Z",
+      "filepath": "/uploads/brain_16.jpg"
+    },
+    {
+      "id": "c6b31729-fec7-4e9f-b6ed-2131678c2a2c",
+      "filename": "brain_17.jpg",
+      "originalName": "brain_17.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 31446,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.895Z",
+      "filepath": "/uploads/brain_17.jpg"
+    },
+    {
+      "id": "e9f997e5-6c68-43c0-b3f4-7b11a87807ce",
+      "filename": "brain_18.jpg",
+      "originalName": "brain_18.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 32557,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.895Z",
+      "filepath": "/uploads/brain_18.jpg"
+    },
+    {
+      "id": "8a41953e-e7a9-44e7-8a5d-3d13f705d032",
+      "filename": "brain_19.jpg",
+      "originalName": "brain_19.jpg",
+      "categoryId": "e2a65d8a-f8ba-4ede-9816-d34e9a0c90ae",
+      "categoryName": "Brain",
+      "tags": [
+        "brain",
+        "X-ray"
+      ],
+      "size": 20801,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/brain_19.jpg"
+    },
+    {
+      "id": "b83ef8f9-62dd-4d7c-85e3-4ba3e4a1e958",
+      "filename": "chest_Viral Pneumonia-1322.png",
+      "originalName": "chest_Viral Pneumonia-1322.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 41999,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1322.png"
+    },
+    {
+      "id": "66c774b7-80ad-49a0-853e-0b2d6d333ca2",
+      "filename": "chest_Viral Pneumonia-1323.png",
+      "originalName": "chest_Viral Pneumonia-1323.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 42190,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1323.png"
+    },
+    {
+      "id": "a87dc2b8-a49b-4db9-97d1-aefcd2ec6f71",
+      "filename": "chest_Viral Pneumonia-1324.png",
+      "originalName": "chest_Viral Pneumonia-1324.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 36972,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1324.png"
+    },
+    {
+      "id": "9f18aced-c6bb-4826-8cdc-4e8b354c3024",
+      "filename": "chest_Viral Pneumonia-1325.png",
+      "originalName": "chest_Viral Pneumonia-1325.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 35152,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1325.png"
+    },
+    {
+      "id": "33063547-79d0-4285-8a07-756661b97069",
+      "filename": "chest_Viral Pneumonia-1326.png",
+      "originalName": "chest_Viral Pneumonia-1326.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 38673,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1326.png"
+    },
+    {
+      "id": "d715e3f4-e294-4b0c-91dc-61c163be1ad7",
+      "filename": "chest_Viral Pneumonia-1327.png",
+      "originalName": "chest_Viral Pneumonia-1327.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 41188,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1327.png"
+    },
+    {
+      "id": "c0a4ceda-5994-4bb3-913e-4478fc0fda6c",
+      "filename": "chest_Viral Pneumonia-1328.png",
+      "originalName": "chest_Viral Pneumonia-1328.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 37984,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1328.png"
+    },
+    {
+      "id": "2e1c8a8e-7853-4490-95ed-b1b803fc10c7",
+      "filename": "chest_Viral Pneumonia-1329.png",
+      "originalName": "chest_Viral Pneumonia-1329.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 40525,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1329.png"
+    },
+    {
+      "id": "133b51c2-b777-4f72-b4cc-c063dd58288f",
+      "filename": "chest_Viral Pneumonia-1330.png",
+      "originalName": "chest_Viral Pneumonia-1330.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 40202,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1330.png"
+    },
+    {
+      "id": "3bc33ec2-30bd-4ca2-a8de-f8270d2b058f",
+      "filename": "chest_Viral Pneumonia-1331.png",
+      "originalName": "chest_Viral Pneumonia-1331.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 39500,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1331.png"
+    },
+    {
+      "id": "835805c6-fc01-493e-969c-0c2add906ce8",
+      "filename": "chest_Viral Pneumonia-1332.png",
+      "originalName": "chest_Viral Pneumonia-1332.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 40017,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1332.png"
+    },
+    {
+      "id": "84ffbcac-2f5b-4889-83a2-d99cd5b7fb41",
+      "filename": "chest_Viral Pneumonia-1333.png",
+      "originalName": "chest_Viral Pneumonia-1333.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 42279,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1333.png"
+    },
+    {
+      "id": "f64dc509-bcbe-4b10-8b12-7128faa6dae6",
+      "filename": "chest_Viral Pneumonia-1334.png",
+      "originalName": "chest_Viral Pneumonia-1334.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 39484,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1334.png"
+    },
+    {
+      "id": "c8d834b6-3a41-4268-b0b2-3d226294403a",
+      "filename": "chest_Viral Pneumonia-1335.png",
+      "originalName": "chest_Viral Pneumonia-1335.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 39121,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1335.png"
+    },
+    {
+      "id": "cef41b26-6431-41cd-8053-17e72fa2733d",
+      "filename": "chest_Viral Pneumonia-1336.png",
+      "originalName": "chest_Viral Pneumonia-1336.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 38507,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1336.png"
+    },
+    {
+      "id": "faab6914-095f-488d-899e-38c2de13d8de",
+      "filename": "chest_Viral Pneumonia-1337.png",
+      "originalName": "chest_Viral Pneumonia-1337.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 41188,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1337.png"
+    },
+    {
+      "id": "31836751-bea8-4a03-90f2-729d194cc8d7",
+      "filename": "chest_Viral Pneumonia-1338.png",
+      "originalName": "chest_Viral Pneumonia-1338.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 40614,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1338.png"
+    },
+    {
+      "id": "57634afd-2419-4c60-bf91-5e7f551bedac",
+      "filename": "chest_Viral Pneumonia-1339.png",
+      "originalName": "chest_Viral Pneumonia-1339.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 38563,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1339.png"
+    },
+    {
+      "id": "124adf94-168e-46ae-976a-19fa5b9c4378",
+      "filename": "chest_Viral Pneumonia-1340.png",
+      "originalName": "chest_Viral Pneumonia-1340.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 39349,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1340.png"
+    },
+    {
+      "id": "ea3bc82b-e7d4-4956-a078-750597a53174",
+      "filename": "chest_Viral Pneumonia-1341.png",
+      "originalName": "chest_Viral Pneumonia-1341.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 39335,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1341.png"
+    },
+    {
+      "id": "98ad79e1-4fa5-4353-b65b-fa3e23d2f124",
+      "filename": "chest_Viral Pneumonia-1342.png",
+      "originalName": "chest_Viral Pneumonia-1342.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 38526,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1342.png"
+    },
+    {
+      "id": "c4cc25c1-0e82-4aaf-862f-cab025613825",
+      "filename": "chest_Viral Pneumonia-1343.png",
+      "originalName": "chest_Viral Pneumonia-1343.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 33265,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1343.png"
+    },
+    {
+      "id": "45f06081-f88d-4604-8629-ac799afb298e",
+      "filename": "chest_Viral Pneumonia-1344.png",
+      "originalName": "chest_Viral Pneumonia-1344.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 35945,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1344.png"
+    },
+    {
+      "id": "2bd0a3aa-9c57-4cb6-a47b-e9b90c5c3e0e",
+      "filename": "chest_Viral Pneumonia-1345.png",
+      "originalName": "chest_Viral Pneumonia-1345.png",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 36502,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.895Z",
+      "filepath": "/uploads/chest_Viral Pneumonia-1345.png"
+    },
+    {
+      "id": "a04e10f3-8c03-49fb-bdc1-ab30fe54db3d",
+      "filename": "chest_wong-0000.jpg",
+      "originalName": "chest_wong-0000.jpg",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 29824,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.895Z",
+      "filepath": "/uploads/chest_wong-0000.jpg"
+    },
+    {
+      "id": "b7e26c42-da8b-409c-b817-43567567da6c",
+      "filename": "chest_wong-0003 (1).jpg",
+      "originalName": "chest_wong-0003 (1).jpg",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 69261,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.895Z",
+      "filepath": "/uploads/chest_wong-0003 (1).jpg"
+    },
+    {
+      "id": "e9c8c466-b2c7-4129-875b-b426f6153c88",
+      "filename": "chest_wong-0003.jpg",
+      "originalName": "chest_wong-0003.jpg",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 69261,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.895Z",
+      "filepath": "/uploads/chest_wong-0003.jpg"
+    },
+    {
+      "id": "2210b911-b096-4427-8f7e-b9b93af9b34d",
+      "filename": "chest_wong-0005.jpg",
+      "originalName": "chest_wong-0005.jpg",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 28098,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.895Z",
+      "filepath": "/uploads/chest_wong-0005.jpg"
+    },
+    {
+      "id": "702d5335-9be7-4420-9730-98ff81063cef",
+      "filename": "chest_yxppt-2020-02-19_00-51-27_287214-day10.jpg",
+      "originalName": "chest_yxppt-2020-02-19_00-51-27_287214-day10.jpg",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 11465,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.895Z",
+      "filepath": "/uploads/chest_yxppt-2020-02-19_00-51-27_287214-day10.jpg"
+    },
+    {
+      "id": "304b13d6-f922-4cad-9dbc-800e0ee6fc3d",
+      "filename": "chest_yxppt-2020-02-19_00-51-27_287214-day8.jpg",
+      "originalName": "chest_yxppt-2020-02-19_00-51-27_287214-day8.jpg",
+      "categoryId": "e7ee9385-776e-4372-973d-790be310d53b",
+      "categoryName": "Chest",
+      "tags": [
+        "chest",
+        "X-ray"
+      ],
+      "size": 9816,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/chest_yxppt-2020-02-19_00-51-27_287214-day8.jpg"
+    },
+    {
+      "id": "54d011d8-f238-4e26-aa20-cf374028c3fe",
+      "filename": "dental_imtkaggleteam_dental_radiography_f0341383dd1c.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_f0341383dd1c.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 17569,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_f0341383dd1c.jpg"
+    },
+    {
+      "id": "adae2181-4f83-41e3-9e63-cb03ff3dd2b5",
+      "filename": "dental_imtkaggleteam_dental_radiography_f2881ee5ecd2.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_f2881ee5ecd2.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 17993,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_f2881ee5ecd2.jpg"
+    },
+    {
+      "id": "13192ad8-3fa8-4248-9d12-c39a25493268",
+      "filename": "dental_imtkaggleteam_dental_radiography_f415185865d7.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_f415185865d7.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 15853,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_f415185865d7.jpg"
+    },
+    {
+      "id": "de6a3857-a8f0-4d8f-8c27-e586370e20d4",
+      "filename": "dental_imtkaggleteam_dental_radiography_f659082a7462.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_f659082a7462.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 15263,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_f659082a7462.jpg"
+    },
+    {
+      "id": "7529b14c-893b-4c70-8668-9ecee97bf933",
+      "filename": "dental_imtkaggleteam_dental_radiography_f76786a89b66.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_f76786a89b66.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 17183,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_f76786a89b66.jpg"
+    },
+    {
+      "id": "ebba5a4a-d03b-4dc8-a130-ecae98269178",
+      "filename": "dental_imtkaggleteam_dental_radiography_f77034d13580.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_f77034d13580.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 13760,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_f77034d13580.jpg"
+    },
+    {
+      "id": "5aab5eac-40ff-4baf-bf13-eb45cd8f09b9",
+      "filename": "dental_imtkaggleteam_dental_radiography_f8013b978ee7.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_f8013b978ee7.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 13724,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_f8013b978ee7.jpg"
+    },
+    {
+      "id": "243adcfa-3dcf-4d1a-910f-5bf1bfc248d9",
+      "filename": "dental_imtkaggleteam_dental_radiography_f8857bbf6cbf.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_f8857bbf6cbf.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 21883,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_f8857bbf6cbf.jpg"
+    },
+    {
+      "id": "7d0cea1c-4b56-42c9-b163-e921b5ed37d4",
+      "filename": "dental_imtkaggleteam_dental_radiography_f97129d1fc30.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_f97129d1fc30.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 16718,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_f97129d1fc30.jpg"
+    },
+    {
+      "id": "275c783f-18af-4acd-8302-0a6c520cf904",
+      "filename": "dental_imtkaggleteam_dental_radiography_fa13852813d0.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fa13852813d0.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 18008,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fa13852813d0.jpg"
+    },
+    {
+      "id": "c62b892b-7320-4bd8-96fd-fba9179d0478",
+      "filename": "dental_imtkaggleteam_dental_radiography_fad27d51c2e9.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fad27d51c2e9.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 17836,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fad27d51c2e9.jpg"
+    },
+    {
+      "id": "525a2ab9-8082-4ae9-8387-cb7abd15efe7",
+      "filename": "dental_imtkaggleteam_dental_radiography_fb2935e2d8dc.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fb2935e2d8dc.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 14356,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fb2935e2d8dc.jpg"
+    },
+    {
+      "id": "92f884e3-bb9b-42f7-87d9-44d7cce3b293",
+      "filename": "dental_imtkaggleteam_dental_radiography_fb3352dff536.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fb3352dff536.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 12533,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fb3352dff536.jpg"
+    },
+    {
+      "id": "f1c43ef3-3ada-49a5-b377-d846d0c33477",
+      "filename": "dental_imtkaggleteam_dental_radiography_fb9174efb61e.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fb9174efb61e.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 17627,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fb9174efb61e.jpg"
+    },
+    {
+      "id": "8b201a25-e1a2-4094-85fa-a50d1ade8050",
+      "filename": "dental_imtkaggleteam_dental_radiography_fc45875b27ab.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fc45875b27ab.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 16659,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fc45875b27ab.jpg"
+    },
+    {
+      "id": "697f8923-6ffb-4657-91b4-0b724170c9bf",
+      "filename": "dental_imtkaggleteam_dental_radiography_fcdfe34291c3.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fcdfe34291c3.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 14915,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fcdfe34291c3.jpg"
+    },
+    {
+      "id": "e54db653-44d2-4da7-a656-2887c09676b7",
+      "filename": "dental_imtkaggleteam_dental_radiography_fce67c092f54.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fce67c092f54.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 18957,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fce67c092f54.jpg"
+    },
+    {
+      "id": "9d43b0b4-f4d2-4502-a20c-cc44df8b0ef3",
+      "filename": "dental_imtkaggleteam_dental_radiography_fd114d30fbf0.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fd114d30fbf0.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 16381,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fd114d30fbf0.jpg"
+    },
+    {
+      "id": "34a2e330-3120-4389-a3ef-89621469d31d",
+      "filename": "dental_imtkaggleteam_dental_radiography_fd7b7f461a7e.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fd7b7f461a7e.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 13061,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fd7b7f461a7e.jpg"
+    },
+    {
+      "id": "3364c76c-7c90-4c70-b6ca-9ef7190017cf",
+      "filename": "dental_imtkaggleteam_dental_radiography_fdaee8708e50.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fdaee8708e50.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 14203,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fdaee8708e50.jpg"
+    },
+    {
+      "id": "615b8a3c-62d1-4d0a-9ec7-74799fbd5a2c",
+      "filename": "dental_imtkaggleteam_dental_radiography_fe08e2ce75d9.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fe08e2ce75d9.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 21242,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fe08e2ce75d9.jpg"
+    },
+    {
+      "id": "146630fc-ccee-4c41-b9ae-93f34338eaac",
+      "filename": "dental_imtkaggleteam_dental_radiography_fe269167341f.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fe269167341f.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 16191,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fe269167341f.jpg"
+    },
+    {
+      "id": "3d46ed7b-953d-4f78-b749-93d35f82f646",
+      "filename": "dental_imtkaggleteam_dental_radiography_fe39e2288ff3.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fe39e2288ff3.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 14097,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fe39e2288ff3.jpg"
+    },
+    {
+      "id": "60654d60-f81b-4541-be48-e660e9ff8f0e",
+      "filename": "dental_imtkaggleteam_dental_radiography_fe4cb8cab4af.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fe4cb8cab4af.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 12925,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fe4cb8cab4af.jpg"
+    },
+    {
+      "id": "8dab0dc0-e132-41f0-b561-43603b96b272",
+      "filename": "dental_imtkaggleteam_dental_radiography_fe84f1f26547.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fe84f1f26547.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 11978,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fe84f1f26547.jpg"
+    },
+    {
+      "id": "465ab538-fb8d-46fc-98db-386628b0b6cb",
+      "filename": "dental_imtkaggleteam_dental_radiography_feb41f9b387f.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_feb41f9b387f.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 15247,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_feb41f9b387f.jpg"
+    },
+    {
+      "id": "265635f6-8d38-41b5-adc1-f25571d189fe",
+      "filename": "dental_imtkaggleteam_dental_radiography_ff3d1dad441f.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_ff3d1dad441f.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 16543,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_ff3d1dad441f.jpg"
+    },
+    {
+      "id": "21f6ac09-f932-43ac-a421-f541f63568eb",
+      "filename": "dental_imtkaggleteam_dental_radiography_ff88d024c453.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_ff88d024c453.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 14964,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_ff88d024c453.jpg"
+    },
+    {
+      "id": "bb966baa-a6a8-4ed3-a21f-daf763cdfad1",
+      "filename": "dental_imtkaggleteam_dental_radiography_ffe4d7fc70cc.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_ffe4d7fc70cc.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 15352,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_ffe4d7fc70cc.jpg"
+    },
+    {
+      "id": "044269b6-b2bd-493e-b8e0-11027f67e0e9",
+      "filename": "dental_imtkaggleteam_dental_radiography_fff1cbea0f3a.jpg",
+      "originalName": "dental_imtkaggleteam_dental_radiography_fff1cbea0f3a.jpg",
+      "categoryId": "4a93d221-581e-4444-a42d-261acce90bac",
+      "categoryName": "Dental",
+      "tags": [
+        "dental",
+        "AP",
+        "X-ray"
+      ],
+      "size": 15196,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/dental_imtkaggleteam_dental_radiography_fff1cbea0f3a.jpg"
+    },
+    {
+      "id": "052d1278-6300-4043-aa33-77583a05e9df",
+      "filename": "foot_001.png",
+      "originalName": "foot_001.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 151465,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.895Z",
+      "filepath": "/uploads/foot_001.png"
+    },
+    {
+      "id": "32bc2d9e-7eff-4eb9-88b8-3dea5cbbbe9d",
+      "filename": "foot_002.png",
+      "originalName": "foot_002.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 136942,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.895Z",
+      "filepath": "/uploads/foot_002.png"
+    },
+    {
+      "id": "95a9d585-a1ca-4e7a-9805-a17f37ca4263",
+      "filename": "foot_003.png",
+      "originalName": "foot_003.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 108340,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/foot_003.png"
+    },
+    {
+      "id": "272e8e71-acdb-457f-bef9-82d387d5f436",
+      "filename": "foot_004.png",
+      "originalName": "foot_004.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 206916,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.895Z",
+      "filepath": "/uploads/foot_004.png"
+    },
+    {
+      "id": "6e58cd94-0e73-48c0-b2c0-a7641a4e9544",
+      "filename": "foot_005.png",
+      "originalName": "foot_005.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 178487,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.895Z",
+      "filepath": "/uploads/foot_005.png"
+    },
+    {
+      "id": "a1f608a7-77c0-40cd-84cc-9e6ac82f8b1f",
+      "filename": "foot_006.png",
+      "originalName": "foot_006.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 139198,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.895Z",
+      "filepath": "/uploads/foot_006.png"
+    },
+    {
+      "id": "6b53cac6-4660-4c52-b210-a04f95361f96",
+      "filename": "foot_007.png",
+      "originalName": "foot_007.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 214018,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.895Z",
+      "filepath": "/uploads/foot_007.png"
+    },
+    {
+      "id": "4ced1583-7226-4ea9-96f6-efaca8f4686e",
+      "filename": "foot_008.png",
+      "originalName": "foot_008.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 102280,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.895Z",
+      "filepath": "/uploads/foot_008.png"
+    },
+    {
+      "id": "ad82c1db-bb3b-4faa-a765-920e5967ac26",
+      "filename": "foot_009.png",
+      "originalName": "foot_009.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 71386,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.895Z",
+      "filepath": "/uploads/foot_009.png"
+    },
+    {
+      "id": "04e5af8e-a03d-4ef0-a609-47fdebf9bd3f",
+      "filename": "foot_010.png",
+      "originalName": "foot_010.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 64943,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.895Z",
+      "filepath": "/uploads/foot_010.png"
+    },
+    {
+      "id": "7e9dc539-8bb0-4dee-a0f0-87ece841268e",
+      "filename": "foot_011.png",
+      "originalName": "foot_011.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 50858,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.895Z",
+      "filepath": "/uploads/foot_011.png"
+    },
+    {
+      "id": "30fe40c0-3182-4ca7-a68b-3a69cb20100a",
+      "filename": "foot_012.png",
+      "originalName": "foot_012.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 53462,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.895Z",
+      "filepath": "/uploads/foot_012.png"
+    },
+    {
+      "id": "95ab620d-6a9f-41ff-b4b3-99297afc3564",
+      "filename": "foot_013.png",
+      "originalName": "foot_013.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 68127,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.895Z",
+      "filepath": "/uploads/foot_013.png"
+    },
+    {
+      "id": "f21808aa-5731-4e22-87dc-9d588b097d0c",
+      "filename": "foot_014.png",
+      "originalName": "foot_014.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 56419,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.895Z",
+      "filepath": "/uploads/foot_014.png"
+    },
+    {
+      "id": "32532df6-2df4-4979-ab98-1da99d3d7840",
+      "filename": "foot_015.png",
+      "originalName": "foot_015.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 51311,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.895Z",
+      "filepath": "/uploads/foot_015.png"
+    },
+    {
+      "id": "8ee40f9b-5eaf-4421-852b-fc5613448b6a",
+      "filename": "foot_016.png",
+      "originalName": "foot_016.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 86157,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.895Z",
+      "filepath": "/uploads/foot_016.png"
+    },
+    {
+      "id": "df4a251b-cb8d-4181-95b8-a0a7dfc129ab",
+      "filename": "foot_017.png",
+      "originalName": "foot_017.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 79268,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.895Z",
+      "filepath": "/uploads/foot_017.png"
+    },
+    {
+      "id": "135073c0-08c1-4720-8d57-72b322128e1f",
+      "filename": "foot_018.png",
+      "originalName": "foot_018.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 71320,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.896Z",
+      "filepath": "/uploads/foot_018.png"
+    },
+    {
+      "id": "cf1edd6e-baba-4f4b-914d-ccf5cd2b418d",
+      "filename": "foot_019.png",
+      "originalName": "foot_019.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 111783,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.896Z",
+      "filepath": "/uploads/foot_019.png"
+    },
+    {
+      "id": "ecb7c1a1-200a-4e57-8048-648a013a1bee",
+      "filename": "foot_020.png",
+      "originalName": "foot_020.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 64952,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.896Z",
+      "filepath": "/uploads/foot_020.png"
+    },
+    {
+      "id": "b33359fd-188b-4976-ab3d-642d0507beee",
+      "filename": "foot_021.png",
+      "originalName": "foot_021.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 103414,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.896Z",
+      "filepath": "/uploads/foot_021.png"
+    },
+    {
+      "id": "20c3286f-387d-4f62-9fb1-a59e3c0b523d",
+      "filename": "foot_022.png",
+      "originalName": "foot_022.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 94033,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.896Z",
+      "filepath": "/uploads/foot_022.png"
+    },
+    {
+      "id": "1ec7e5b5-8d1b-408e-87b0-8dfcb02c59c2",
+      "filename": "foot_023.png",
+      "originalName": "foot_023.png",
+      "categoryId": "ed9b49fd-e076-424a-bde5-2e212ab2b138",
+      "categoryName": "Foot",
+      "tags": [
+        "foot",
+        "X-ray"
+      ],
+      "size": 295328,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.896Z",
+      "filepath": "/uploads/foot_023.png"
+    },
+    {
+      "id": "4a0c40c8-43ff-4ac4-a465-87481851f7f2",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec1155c9bf7b.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec1155c9bf7b.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9094,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec1155c9bf7b.jpg"
+    },
+    {
+      "id": "d4abbf5f-f321-4022-b009-58f95f9d181e",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec275b6f440c.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec275b6f440c.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9799,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec275b6f440c.jpg"
+    },
+    {
+      "id": "05ec3fc6-73db-4a14-bdd2-e1456a51cb73",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec4111ffb1b5.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec4111ffb1b5.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 7571,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec4111ffb1b5.jpg"
+    },
+    {
+      "id": "8c1a0e62-9d14-48e8-b557-7f6440df26aa",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec6e0e1bc946.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec6e0e1bc946.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 10015,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec6e0e1bc946.jpg"
+    },
+    {
+      "id": "f6591d84-63d1-4f02-a112-8d50fd5695fc",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec7bc72b2ce4.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec7bc72b2ce4.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 10162,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ec7bc72b2ce4.jpg"
+    },
+    {
+      "id": "a05818dc-9b73-4f05-8277-1591b23666d4",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_eca46565f4fc.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_eca46565f4fc.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 12060,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_eca46565f4fc.jpg"
+    },
+    {
+      "id": "3d030e79-eb58-413e-a485-39c07e424d31",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_eca9fb6de7b3.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_eca9fb6de7b3.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 11829,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_eca9fb6de7b3.jpg"
+    },
+    {
+      "id": "6767d28b-20c1-4ab4-8924-017b16327c3e",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ecbbae28a966.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ecbbae28a966.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 11560,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ecbbae28a966.jpg"
+    },
+    {
+      "id": "7ab69656-194f-4f4f-856c-ec608e5763fb",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ecbcbc3571f9.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ecbcbc3571f9.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 14487,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ecbcbc3571f9.jpg"
+    },
+    {
+      "id": "0a1a6225-1cb0-4900-9183-9d0f2e06c731",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ed2bb60299fc.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ed2bb60299fc.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 8709,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ed2bb60299fc.jpg"
+    },
+    {
+      "id": "d618ac70-598a-4cc3-80d9-1d94146f1126",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ed8a71be8f9e.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ed8a71be8f9e.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9994,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ed8a71be8f9e.jpg"
+    },
+    {
+      "id": "a5007963-f289-4aa2-948c-4be39a3d1cc2",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_edcf52c7d0b9.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_edcf52c7d0b9.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 8650,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_edcf52c7d0b9.jpg"
+    },
+    {
+      "id": "dcc2b1db-ff9b-4147-a450-27c489a91d99",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ee6b2d829d72.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ee6b2d829d72.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 11092,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ee6b2d829d72.jpg"
+    },
+    {
+      "id": "ae00cf8c-826c-4fa8-be48-20ed2c36eed0",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ee8c91dce00b.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ee8c91dce00b.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 12419,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_ee8c91dce00b.jpg"
+    },
+    {
+      "id": "6600a719-367c-4a75-b24c-1dad0faf3b63",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f069abdb72cd.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f069abdb72cd.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 8730,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f069abdb72cd.jpg"
+    },
+    {
+      "id": "0b7a2029-7286-4b12-9570-633c05d666c2",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0743b825a99.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0743b825a99.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 10496,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0743b825a99.jpg"
+    },
+    {
+      "id": "04cec859-e3bf-4a4d-ba17-c82aab59e1ee",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0c0f8fa03c6.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0c0f8fa03c6.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9544,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0c0f8fa03c6.jpg"
+    },
+    {
+      "id": "504c1718-542d-431c-8efe-43ea1a905311",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0c1891cc0cb.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0c1891cc0cb.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 7734,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0c1891cc0cb.jpg"
+    },
+    {
+      "id": "e6992cba-a886-494f-999e-7a4b0fd369a8",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0cdd643ac9c.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0cdd643ac9c.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9402,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f0cdd643ac9c.jpg"
+    },
+    {
+      "id": "1440e697-c96f-4cbd-9d9e-e247433e813c",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f22e09e7ab1b.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f22e09e7ab1b.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 10063,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f22e09e7ab1b.jpg"
+    },
+    {
+      "id": "0a97fb58-8f2c-4189-8598-a7ba0aa2a843",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f304f0fcc497.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f304f0fcc497.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 10669,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f304f0fcc497.jpg"
+    },
+    {
+      "id": "803be043-57c0-40d9-ae52-85dc3b12d3df",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f318d9642b69.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f318d9642b69.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 10120,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f318d9642b69.jpg"
+    },
+    {
+      "id": "c4a726a9-8448-4da3-9e51-9a4c35b5fa1d",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f32e4cf5a279.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f32e4cf5a279.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 12591,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f32e4cf5a279.jpg"
+    },
+    {
+      "id": "da225487-f674-40df-b940-264280c68609",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f385175a7005.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f385175a7005.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 12099,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f385175a7005.jpg"
+    },
+    {
+      "id": "214ca533-055b-4be7-b5bb-1ce21491816a",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f49be4988b33.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f49be4988b33.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 0,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f49be4988b33.jpg"
+    },
+    {
+      "id": "b63277e4-6f00-40ca-978f-f9215af40d12",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f5499bcdd5b5.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f5499bcdd5b5.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9511,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f5499bcdd5b5.jpg"
+    },
+    {
+      "id": "8cab2592-e746-411b-bce5-54df0764449e",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f54e05368955.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f54e05368955.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9627,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f54e05368955.jpg"
+    },
+    {
+      "id": "44ad8380-9bb0-4ff1-bb19-57f6d1935630",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f57ddaf80091.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f57ddaf80091.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 10475,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f57ddaf80091.jpg"
+    },
+    {
+      "id": "3b708636-03b8-4226-b451-6b7a4ed6cda4",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f6588e7c3712.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f6588e7c3712.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 12245,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f6588e7c3712.jpg"
+    },
+    {
+      "id": "00e60334-31f7-403c-a537-ef52c676829b",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f67b59227e48.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f67b59227e48.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9881,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f67b59227e48.jpg"
+    },
+    {
+      "id": "283648fd-0f4a-4729-9d45-e38a871fb6a9",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f70f349b7c27.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f70f349b7c27.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9906,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f70f349b7c27.jpg"
+    },
+    {
+      "id": "5756d615-947e-4ffe-b5ef-d337dd77d309",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f73e24f75097.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f73e24f75097.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 11343,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f73e24f75097.jpg"
+    },
+    {
+      "id": "c567ebdb-32c7-4cfe-9607-6df2d7caf37c",
+      "filename": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f75d68d2baa0.jpg",
+      "originalName": "fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f75d68d2baa0.jpg",
+      "categoryId": "b8b73aa8-4114-4462-b6b6-4a514c81b304",
+      "categoryName": "Fracture",
+      "tags": [
+        "fracture",
+        "CT",
+        "X-ray"
+      ],
+      "size": 9281,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.896Z",
+      "filepath": "/uploads/fracture_bmadushanirodrigo_fracture_multi_region_x_ray_data_f75d68d2baa0.jpg"
+    },
+    {
+      "id": "69bbc225-3716-4753-b2af-e926053add13",
+      "filename": "hand_xray_164.png",
+      "originalName": "hand_xray_164.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 229969,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_164.png"
+    },
+    {
+      "id": "70311220-1776-4678-838d-54e63e622048",
+      "filename": "hand_xray_165.png",
+      "originalName": "hand_xray_165.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 158196,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_165.png"
+    },
+    {
+      "id": "3d1e13ea-caef-4e5f-9ef0-0dc3ae43e6bb",
+      "filename": "hand_xray_166.png",
+      "originalName": "hand_xray_166.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 289308,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_166.png"
+    },
+    {
+      "id": "ec3779a4-7ccd-4902-bb11-9ecaa9c63aa6",
+      "filename": "hand_xray_167.png",
+      "originalName": "hand_xray_167.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 28746,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_167.png"
+    },
+    {
+      "id": "0229b64b-69a9-4afa-be1f-3f4fa2aa25df",
+      "filename": "hand_xray_168.png",
+      "originalName": "hand_xray_168.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 94197,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_168.png"
+    },
+    {
+      "id": "1f595b8e-1c84-4c47-be69-ab83559d5488",
+      "filename": "hand_xray_169.png",
+      "originalName": "hand_xray_169.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 175475,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_169.png"
+    },
+    {
+      "id": "ab28c4fe-f238-4e61-8c6a-4dfc446eae8e",
+      "filename": "hand_xray_170.png",
+      "originalName": "hand_xray_170.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 227048,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_170.png"
+    },
+    {
+      "id": "895c8c18-df5d-40c6-87eb-f9c9ba80868a",
+      "filename": "hand_xray_171.png",
+      "originalName": "hand_xray_171.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 431794,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_171.png"
+    },
+    {
+      "id": "6ec552ec-7204-4c43-8f97-d1d18d7799bf",
+      "filename": "hand_xray_172.png",
+      "originalName": "hand_xray_172.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 213798,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_172.png"
+    },
+    {
+      "id": "ad974f5e-afc8-44c7-8ef8-454d385e4088",
+      "filename": "hand_xray_173.png",
+      "originalName": "hand_xray_173.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 256633,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_173.png"
+    },
+    {
+      "id": "e2438772-aedf-41fc-bc80-76ca263780c6",
+      "filename": "hand_xray_174.png",
+      "originalName": "hand_xray_174.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 207450,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_174.png"
+    },
+    {
+      "id": "de0c16fb-83c0-477e-ad55-9c5b24d273eb",
+      "filename": "hand_xray_175.png",
+      "originalName": "hand_xray_175.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 485588,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_175.png"
+    },
+    {
+      "id": "31a0f078-6b72-4254-bec4-fe099c11f082",
+      "filename": "hand_xray_176.png",
+      "originalName": "hand_xray_176.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 224257,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_176.png"
+    },
+    {
+      "id": "6d0ff218-d97f-45b1-919a-3020127d0f7e",
+      "filename": "hand_xray_177.png",
+      "originalName": "hand_xray_177.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 163253,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_177.png"
+    },
+    {
+      "id": "223031d2-1eda-4c27-96fc-2d0587388877",
+      "filename": "hand_xray_180.png",
+      "originalName": "hand_xray_180.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 312538,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_180.png"
+    },
+    {
+      "id": "8cf16439-55d9-4286-9a01-c615ba1788fd",
+      "filename": "hand_xray_181.png",
+      "originalName": "hand_xray_181.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 652222,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_181.png"
+    },
+    {
+      "id": "7704cce5-95a2-4599-bd79-4315e8b72406",
+      "filename": "hand_xray_183.png",
+      "originalName": "hand_xray_183.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 314623,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_183.png"
+    },
+    {
+      "id": "9154ba8a-521a-4caa-a7f1-ccd9fb11ab2c",
+      "filename": "hand_xray_184.png",
+      "originalName": "hand_xray_184.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 128474,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_184.png"
+    },
+    {
+      "id": "a4db6bc5-75d9-42d6-b684-28eb88abbcc3",
+      "filename": "hand_xray_185.png",
+      "originalName": "hand_xray_185.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 419066,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_185.png"
+    },
+    {
+      "id": "4233de0d-ee03-45b4-9f84-56d4dddd01ec",
+      "filename": "hand_xray_187.png",
+      "originalName": "hand_xray_187.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 310672,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_187.png"
+    },
+    {
+      "id": "b2caab15-8fc5-4952-a27d-fc6f6756f0c3",
+      "filename": "hand_xray_188.png",
+      "originalName": "hand_xray_188.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 180377,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_188.png"
+    },
+    {
+      "id": "715316d8-0315-430c-ab68-6798d03d2e40",
+      "filename": "hand_xray_189.png",
+      "originalName": "hand_xray_189.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 320280,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_189.png"
+    },
+    {
+      "id": "f1270899-fe58-4bfa-9cea-48ed315df68d",
+      "filename": "hand_xray_190.png",
+      "originalName": "hand_xray_190.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 148980,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_190.png"
+    },
+    {
+      "id": "945a5ed3-9fc9-4129-a82e-f059e837eb12",
+      "filename": "hand_xray_191.png",
+      "originalName": "hand_xray_191.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 118334,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_191.png"
+    },
+    {
+      "id": "c88ea203-1b37-4f72-8719-52bfa4dc21ac",
+      "filename": "hand_xray_192.png",
+      "originalName": "hand_xray_192.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 228747,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_192.png"
+    },
+    {
+      "id": "73e84090-86e0-4351-9f40-298e14b2e18f",
+      "filename": "hand_xray_193.png",
+      "originalName": "hand_xray_193.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 192646,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_193.png"
+    },
+    {
+      "id": "cbd51468-2c00-48fe-b4e5-1f3899ee3563",
+      "filename": "hand_xray_194.png",
+      "originalName": "hand_xray_194.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 128760,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_194.png"
+    },
+    {
+      "id": "d3be6401-15c4-4329-8739-2c7d2c8e225b",
+      "filename": "hand_xray_195.png",
+      "originalName": "hand_xray_195.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 177719,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_195.png"
+    },
+    {
+      "id": "63975a41-ab9d-48c5-bbda-f755539f14ff",
+      "filename": "hand_xray_196.png",
+      "originalName": "hand_xray_196.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 97255,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_196.png"
+    },
+    {
+      "id": "18d0c8d0-a1bb-4d8d-a9b0-0c478c2cba2a",
+      "filename": "hand_xray_197.png",
+      "originalName": "hand_xray_197.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 89919,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_197.png"
+    },
+    {
+      "id": "187c74bd-b03c-4fdc-aba6-c08b1e68a798",
+      "filename": "hand_xray_198.png",
+      "originalName": "hand_xray_198.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 374584,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_198.png"
+    },
+    {
+      "id": "7e6ecf2f-7dc5-4015-b47a-f1b7104b1671",
+      "filename": "hand_xray_199.png",
+      "originalName": "hand_xray_199.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 187099,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_199.png"
+    },
+    {
+      "id": "4f8afadc-7da7-43fb-855b-9ca584ea0a54",
+      "filename": "hand_xray_200.png",
+      "originalName": "hand_xray_200.png",
+      "categoryId": "8c2bfdc9-0ac3-45cd-8250-3341674a8db1",
+      "categoryName": "Hand",
+      "tags": [
+        "hand",
+        "X-ray"
+      ],
+      "size": 221235,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.896Z",
+      "filepath": "/uploads/hand_xray_200.png"
+    },
+    {
+      "id": "cb73a38d-425b-4160-827b-aee0886d14a5",
+      "filename": "knee_SevereG4 (14).png",
+      "originalName": "knee_SevereG4 (14).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 31004,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (14).png"
+    },
+    {
+      "id": "416bbd6a-5edc-4170-891f-17e787d686c8",
+      "filename": "knee_SevereG4 (15).png",
+      "originalName": "knee_SevereG4 (15).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 30698,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (15).png"
+    },
+    {
+      "id": "227913e4-44e1-44a1-8720-231b71bba013",
+      "filename": "knee_SevereG4 (16).png",
+      "originalName": "knee_SevereG4 (16).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 34838,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (16).png"
+    },
+    {
+      "id": "6dc1abb4-21e8-4cd0-be0e-7f23c0931731",
+      "filename": "knee_SevereG4 (17).png",
+      "originalName": "knee_SevereG4 (17).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 37347,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (17).png"
+    },
+    {
+      "id": "c65063c5-11c9-40a3-8919-cd1d2ae20bb3",
+      "filename": "knee_SevereG4 (18).png",
+      "originalName": "knee_SevereG4 (18).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 27531,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (18).png"
+    },
+    {
+      "id": "0fd0a13a-8cc6-40a8-959f-221ab51fc6fe",
+      "filename": "knee_SevereG4 (19).png",
+      "originalName": "knee_SevereG4 (19).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 30458,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (19).png"
+    },
+    {
+      "id": "649be8f5-96ac-487a-b31a-a6964cd7c85d",
+      "filename": "knee_SevereG4 (21).png",
+      "originalName": "knee_SevereG4 (21).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 37135,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (21).png"
+    },
+    {
+      "id": "d8c96305-1b36-48e3-8aed-e4c600972e3b",
+      "filename": "knee_SevereG4 (22).png",
+      "originalName": "knee_SevereG4 (22).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 27505,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (22).png"
+    },
+    {
+      "id": "5c2b8dd1-6c0e-4329-9a27-584d6c73d4c9",
+      "filename": "knee_SevereG4 (23).png",
+      "originalName": "knee_SevereG4 (23).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 36439,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (23).png"
+    },
+    {
+      "id": "f8afd8e8-7e24-4d2c-a0eb-493d83f94158",
+      "filename": "knee_SevereG4 (24).png",
+      "originalName": "knee_SevereG4 (24).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 33599,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (24).png"
+    },
+    {
+      "id": "fe283c58-00d7-4f0d-b5da-cc4ff8d6e560",
+      "filename": "knee_SevereG4 (25).png",
+      "originalName": "knee_SevereG4 (25).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 31240,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (25).png"
+    },
+    {
+      "id": "977ce7e9-d68e-4c91-94bb-480faa71ac15",
+      "filename": "knee_SevereG4 (26).png",
+      "originalName": "knee_SevereG4 (26).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 39759,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (26).png"
+    },
+    {
+      "id": "a3c7e669-964b-47b0-8487-99af40c6fc7d",
+      "filename": "knee_SevereG4 (27).png",
+      "originalName": "knee_SevereG4 (27).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 39901,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (27).png"
+    },
+    {
+      "id": "12fa1eb7-37de-4884-84de-77bb295e3600",
+      "filename": "knee_SevereG4 (28).png",
+      "originalName": "knee_SevereG4 (28).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 37759,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (28).png"
+    },
+    {
+      "id": "e1ff605c-aa57-4df7-bfad-4a375b5fd75e",
+      "filename": "knee_SevereG4 (29).png",
+      "originalName": "knee_SevereG4 (29).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 31272,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (29).png"
+    },
+    {
+      "id": "6813ea1d-6dd4-4fdb-983c-f65d1a974910",
+      "filename": "knee_SevereG4 (31).png",
+      "originalName": "knee_SevereG4 (31).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 32534,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (31).png"
+    },
+    {
+      "id": "761de7f0-02a1-450f-8712-5fc118e331c9",
+      "filename": "knee_SevereG4 (32).png",
+      "originalName": "knee_SevereG4 (32).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 32933,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (32).png"
+    },
+    {
+      "id": "489245a5-2760-4981-b031-34daac45e158",
+      "filename": "knee_SevereG4 (33).png",
+      "originalName": "knee_SevereG4 (33).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 35425,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (33).png"
+    },
+    {
+      "id": "a95b0bbf-4126-4d84-9bc2-ce1bc1add454",
+      "filename": "knee_SevereG4 (34).png",
+      "originalName": "knee_SevereG4 (34).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 39456,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (34).png"
+    },
+    {
+      "id": "0528e028-7847-45bd-837e-f9eff669e6e3",
+      "filename": "knee_SevereG4 (35).png",
+      "originalName": "knee_SevereG4 (35).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 34858,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (35).png"
+    },
+    {
+      "id": "5697d29f-3038-40c9-be37-c5ab5c618d47",
+      "filename": "knee_SevereG4 (36).png",
+      "originalName": "knee_SevereG4 (36).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 33633,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (36).png"
+    },
+    {
+      "id": "b2511887-bb44-4a5f-874f-fb094f284fa7",
+      "filename": "knee_SevereG4 (37).png",
+      "originalName": "knee_SevereG4 (37).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 38717,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (37).png"
+    },
+    {
+      "id": "1ed02a99-f41f-421c-bb9f-83b758e4f9ba",
+      "filename": "knee_SevereG4 (38).png",
+      "originalName": "knee_SevereG4 (38).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 32992,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (38).png"
+    },
+    {
+      "id": "738c3323-1f54-4b29-8077-d29584bdce87",
+      "filename": "knee_SevereG4 (39).png",
+      "originalName": "knee_SevereG4 (39).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 45215,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (39).png"
+    },
+    {
+      "id": "1dcf512c-ebd4-40a8-8a46-7de0973a6987",
+      "filename": "knee_SevereG4 (41).png",
+      "originalName": "knee_SevereG4 (41).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 41106,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (41).png"
+    },
+    {
+      "id": "f0243fdd-3911-4be4-b719-7eb54846840b",
+      "filename": "knee_SevereG4 (42).png",
+      "originalName": "knee_SevereG4 (42).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 35417,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (42).png"
+    },
+    {
+      "id": "4d94a397-fc82-4b17-9690-fe5c0d992308",
+      "filename": "knee_SevereG4 (43).png",
+      "originalName": "knee_SevereG4 (43).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 33352,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (43).png"
+    },
+    {
+      "id": "e2a25960-2851-4b8a-a50b-317bfeef3a2b",
+      "filename": "knee_SevereG4 (44).png",
+      "originalName": "knee_SevereG4 (44).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 33128,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (44).png"
+    },
+    {
+      "id": "97cdce5e-9f20-44a9-952d-27a9c4fe0259",
+      "filename": "knee_SevereG4 (45).png",
+      "originalName": "knee_SevereG4 (45).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 34550,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (45).png"
+    },
+    {
+      "id": "6a51925e-3052-4752-8948-88d97770221b",
+      "filename": "knee_SevereG4 (46).png",
+      "originalName": "knee_SevereG4 (46).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 33760,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (46).png"
+    },
+    {
+      "id": "9815f7a6-d4d1-4319-bbef-4cab6fc536de",
+      "filename": "knee_SevereG4 (47).png",
+      "originalName": "knee_SevereG4 (47).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 36342,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (47).png"
+    },
+    {
+      "id": "c2dc86ed-bc69-448b-b7b4-b2fb526fb29e",
+      "filename": "knee_SevereG4 (48).png",
+      "originalName": "knee_SevereG4 (48).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 38635,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (48).png"
+    },
+    {
+      "id": "24c37488-6979-4550-b48c-1850ef0d4463",
+      "filename": "knee_SevereG4 (49).png",
+      "originalName": "knee_SevereG4 (49).png",
+      "categoryId": "c450bc64-fbaa-4042-a782-69a68629d739",
+      "categoryName": "Knee X-Ray",
+      "tags": [
+        "knee x-ray",
+        "X-ray"
+      ],
+      "size": 30541,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.897Z",
+      "filepath": "/uploads/knee_SevereG4 (49).png"
+    },
+    {
+      "id": "4b170008-9176-49f5-ae0b-1377c6337d33",
+      "filename": "skull_001.png",
+      "originalName": "skull_001.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 113014,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.897Z",
+      "filepath": "/uploads/skull_001.png"
+    },
+    {
+      "id": "e5b876fb-0975-44a7-8234-c7c9ef7d7738",
+      "filename": "skull_002.png",
+      "originalName": "skull_002.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 154094,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.897Z",
+      "filepath": "/uploads/skull_002.png"
+    },
+    {
+      "id": "b76794fa-e671-406e-9465-93a0abe14884",
+      "filename": "skull_003.png",
+      "originalName": "skull_003.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 112949,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.897Z",
+      "filepath": "/uploads/skull_003.png"
+    },
+    {
+      "id": "f231eb01-af69-4574-a2fd-f796dfa3f726",
+      "filename": "skull_004.png",
+      "originalName": "skull_004.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 319000,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.898Z",
+      "filepath": "/uploads/skull_004.png"
+    },
+    {
+      "id": "828318ce-c780-49fe-988f-873ccb45faa9",
+      "filename": "skull_005.png",
+      "originalName": "skull_005.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 132218,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.898Z",
+      "filepath": "/uploads/skull_005.png"
+    },
+    {
+      "id": "d3e2420e-882e-4f21-bd9b-9daea00791ad",
+      "filename": "skull_006.png",
+      "originalName": "skull_006.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 120627,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.898Z",
+      "filepath": "/uploads/skull_006.png"
+    },
+    {
+      "id": "5625be30-3f65-478c-aea1-35439e058945",
+      "filename": "skull_007.png",
+      "originalName": "skull_007.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 297252,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.898Z",
+      "filepath": "/uploads/skull_007.png"
+    },
+    {
+      "id": "c58942c5-5631-407c-b979-38489ad0411f",
+      "filename": "skull_008.png",
+      "originalName": "skull_008.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 256602,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.898Z",
+      "filepath": "/uploads/skull_008.png"
+    },
+    {
+      "id": "9717354c-4790-4cf1-9527-465803487fd7",
+      "filename": "skull_009.png",
+      "originalName": "skull_009.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 126389,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.898Z",
+      "filepath": "/uploads/skull_009.png"
+    },
+    {
+      "id": "d027df3a-8e95-430a-be8e-1faf5c35434b",
+      "filename": "skull_010.png",
+      "originalName": "skull_010.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 115712,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.898Z",
+      "filepath": "/uploads/skull_010.png"
+    },
+    {
+      "id": "b48a131e-7ddf-427c-8a76-a25b4a7205f8",
+      "filename": "skull_011.png",
+      "originalName": "skull_011.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 295907,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.898Z",
+      "filepath": "/uploads/skull_011.png"
+    },
+    {
+      "id": "9512b16e-0bbd-4dd3-80db-5c7e156f69e9",
+      "filename": "skull_012.png",
+      "originalName": "skull_012.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 128512,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.898Z",
+      "filepath": "/uploads/skull_012.png"
+    },
+    {
+      "id": "3f033af2-8610-4e93-8a11-1f026b1395d0",
+      "filename": "skull_013.png",
+      "originalName": "skull_013.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 154887,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.898Z",
+      "filepath": "/uploads/skull_013.png"
+    },
+    {
+      "id": "cde95716-b51a-4f57-8d4e-9e033f387f09",
+      "filename": "skull_014.png",
+      "originalName": "skull_014.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 116056,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.898Z",
+      "filepath": "/uploads/skull_014.png"
+    },
+    {
+      "id": "e0733599-65c2-422c-9f89-de24ac49e55a",
+      "filename": "skull_015.png",
+      "originalName": "skull_015.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 137046,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.898Z",
+      "filepath": "/uploads/skull_015.png"
+    },
+    {
+      "id": "7e0909a9-2c5f-41d0-9eac-437cc101fcb8",
+      "filename": "skull_016.png",
+      "originalName": "skull_016.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 118964,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.898Z",
+      "filepath": "/uploads/skull_016.png"
+    },
+    {
+      "id": "383cf0bc-3787-4ee4-90ac-49265d6cb9c8",
+      "filename": "skull_017.png",
+      "originalName": "skull_017.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 159786,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.898Z",
+      "filepath": "/uploads/skull_017.png"
+    },
+    {
+      "id": "53367106-0e2b-4f41-9437-f7964937a760",
+      "filename": "skull_018.png",
+      "originalName": "skull_018.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 103233,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.898Z",
+      "filepath": "/uploads/skull_018.png"
+    },
+    {
+      "id": "c2f2e533-65ac-4c89-bb1f-469e72f2ffd8",
+      "filename": "skull_019.png",
+      "originalName": "skull_019.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 170243,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-25T13:08:56.898Z",
+      "filepath": "/uploads/skull_019.png"
+    },
+    {
+      "id": "574ad529-8c74-4d69-a3a2-aaa248b0f1ae",
+      "filename": "skull_020.png",
+      "originalName": "skull_020.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 68943,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.898Z",
+      "filepath": "/uploads/skull_020.png"
+    },
+    {
+      "id": "e9e890f0-4f22-4fdf-9cd0-d63ae4c56003",
+      "filename": "skull_021.png",
+      "originalName": "skull_021.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 80928,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-19T13:08:56.898Z",
+      "filepath": "/uploads/skull_021.png"
+    },
+    {
+      "id": "cc15306a-d26a-4295-a4c3-ef3ca470a1b4",
+      "filename": "skull_022.png",
+      "originalName": "skull_022.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 105166,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.898Z",
+      "filepath": "/uploads/skull_022.png"
+    },
+    {
+      "id": "da316c7f-da21-4186-bbf9-13f968394152",
+      "filename": "skull_023.png",
+      "originalName": "skull_023.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 104428,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.898Z",
+      "filepath": "/uploads/skull_023.png"
+    },
+    {
+      "id": "a11a6c48-c631-4707-8919-6a62c23d0f50",
+      "filename": "skull_024.png",
+      "originalName": "skull_024.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 89484,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.898Z",
+      "filepath": "/uploads/skull_024.png"
+    },
+    {
+      "id": "40e77e6a-82bb-4147-9c94-c5578d823e8d",
+      "filename": "skull_025.png",
+      "originalName": "skull_025.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 126150,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.898Z",
+      "filepath": "/uploads/skull_025.png"
+    },
+    {
+      "id": "80461bba-f82e-446e-82d1-1db00f36dadb",
+      "filename": "skull_026.png",
+      "originalName": "skull_026.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 147311,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.898Z",
+      "filepath": "/uploads/skull_026.png"
+    },
+    {
+      "id": "ddfa96ff-86a5-4497-81c8-804f0f022557",
+      "filename": "skull_027.png",
+      "originalName": "skull_027.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 235336,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.898Z",
+      "filepath": "/uploads/skull_027.png"
+    },
+    {
+      "id": "fc1d87cb-26fe-4491-b2ae-669e200d9592",
+      "filename": "skull_028.png",
+      "originalName": "skull_028.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 132839,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.898Z",
+      "filepath": "/uploads/skull_028.png"
+    },
+    {
+      "id": "287c1751-a46a-4614-b6df-8dcb7cf2b9fe",
+      "filename": "skull_029.png",
+      "originalName": "skull_029.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 163520,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.898Z",
+      "filepath": "/uploads/skull_029.png"
+    },
+    {
+      "id": "f5669695-a0cc-4077-975e-2e9a44af848a",
+      "filename": "skull_030.png",
+      "originalName": "skull_030.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [
+        "skull",
+        "X-ray"
+      ],
+      "size": 270675,
+      "mimetype": "image/png",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.898Z",
+      "filepath": "/uploads/skull_030.png"
+    },
+    {
+      "id": "43e56bac-ef0c-4c80-a3a1-99c06005d9da",
+      "filename": "spine_100.jpg",
+      "originalName": "spine_100.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 7878,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.898Z",
+      "filepath": "/uploads/spine_100.jpg"
+    },
+    {
+      "id": "09ea1909-98be-47b2-b375-b5e909d2f9c3",
+      "filename": "spine_101.jpg",
+      "originalName": "spine_101.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5026,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.898Z",
+      "filepath": "/uploads/spine_101.jpg"
+    },
+    {
+      "id": "c432b619-d383-495e-bcae-f75f9c524e57",
+      "filename": "spine_102.jpg",
+      "originalName": "spine_102.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 7833,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.898Z",
+      "filepath": "/uploads/spine_102.jpg"
+    },
+    {
+      "id": "d676288c-773b-4346-9fa9-c865d797377c",
+      "filename": "spine_103.jpg",
+      "originalName": "spine_103.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 7878,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.898Z",
+      "filepath": "/uploads/spine_103.jpg"
+    },
+    {
+      "id": "b247f776-27cc-4b56-b448-533f2eb0578d",
+      "filename": "spine_104.jpg",
+      "originalName": "spine_104.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5013,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.898Z",
+      "filepath": "/uploads/spine_104.jpg"
+    },
+    {
+      "id": "16c5904e-eea4-432c-b8fb-1165027ec84c",
+      "filename": "spine_105.jpg",
+      "originalName": "spine_105.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5322,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.898Z",
+      "filepath": "/uploads/spine_105.jpg"
+    },
+    {
+      "id": "279a415a-b855-4069-9388-fc1a5be803fe",
+      "filename": "spine_106.jpg",
+      "originalName": "spine_106.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5253,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.898Z",
+      "filepath": "/uploads/spine_106.jpg"
+    },
+    {
+      "id": "2ad2bad0-b3ac-47f6-9359-63e05691d3d5",
+      "filename": "spine_107.jpg",
+      "originalName": "spine_107.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5134,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.898Z",
+      "filepath": "/uploads/spine_107.jpg"
+    },
+    {
+      "id": "6bf8fc19-4a5f-44fd-a028-29ca4f98d45e",
+      "filename": "spine_108.jpg",
+      "originalName": "spine_108.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5626,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.898Z",
+      "filepath": "/uploads/spine_108.jpg"
+    },
+    {
+      "id": "44f2bea7-f4fc-492b-b09b-84cba2055519",
+      "filename": "spine_109.jpg",
+      "originalName": "spine_109.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5277,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.898Z",
+      "filepath": "/uploads/spine_109.jpg"
+    },
+    {
+      "id": "754c948b-185f-43db-8458-ef0426766d26",
+      "filename": "spine_110.jpg",
+      "originalName": "spine_110.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5138,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.898Z",
+      "filepath": "/uploads/spine_110.jpg"
+    },
+    {
+      "id": "47b7ea56-f356-412c-82dd-6f16f0078fc0",
+      "filename": "spine_111.jpg",
+      "originalName": "spine_111.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 16700,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-24T13:08:56.898Z",
+      "filepath": "/uploads/spine_111.jpg"
+    },
+    {
+      "id": "c6459360-072e-4c1f-bc54-b27cc8bb4464",
+      "filename": "spine_112.jpg",
+      "originalName": "spine_112.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 6074,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.898Z",
+      "filepath": "/uploads/spine_112.jpg"
+    },
+    {
+      "id": "766bbf8f-0c67-4d4a-a750-03334c320fbe",
+      "filename": "spine_113.jpg",
+      "originalName": "spine_113.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 6306,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-20T13:08:56.898Z",
+      "filepath": "/uploads/spine_113.jpg"
+    },
+    {
+      "id": "c1557e12-3d29-4f25-bc0a-8bdebc88020c",
+      "filename": "spine_114.jpg",
+      "originalName": "spine_114.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 11178,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.898Z",
+      "filepath": "/uploads/spine_114.jpg"
+    },
+    {
+      "id": "f22a0904-3425-4e03-a7e7-da3e11f9f75c",
+      "filename": "spine_115.jpg",
+      "originalName": "spine_115.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 10528,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.898Z",
+      "filepath": "/uploads/spine_115.jpg"
+    },
+    {
+      "id": "3e647999-a726-4cfd-bff7-1e43204e9ec2",
+      "filename": "spine_83.jpg",
+      "originalName": "spine_83.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 7276,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.898Z",
+      "filepath": "/uploads/spine_83.jpg"
+    },
+    {
+      "id": "58dc0f8f-b349-4d8d-95b9-ae09187d8651",
+      "filename": "spine_84.jpg",
+      "originalName": "spine_84.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 13413,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.898Z",
+      "filepath": "/uploads/spine_84.jpg"
+    },
+    {
+      "id": "2220a274-095b-4f81-b3c7-d29d75b9afde",
+      "filename": "spine_85.jpg",
+      "originalName": "spine_85.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 14012,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.898Z",
+      "filepath": "/uploads/spine_85.jpg"
+    },
+    {
+      "id": "13a0d133-d78d-4ce3-a9c0-d83d1e53c82c",
+      "filename": "spine_86.jpg",
+      "originalName": "spine_86.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 11026,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.898Z",
+      "filepath": "/uploads/spine_86.jpg"
+    },
+    {
+      "id": "afadf97a-24ca-456c-8fc3-22019468a142",
+      "filename": "spine_87.jpg",
+      "originalName": "spine_87.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 6306,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-21T13:08:56.898Z",
+      "filepath": "/uploads/spine_87.jpg"
+    },
+    {
+      "id": "c0f61af2-2c18-4a93-ae3d-6b12db72ff08",
+      "filename": "spine_88.jpg",
+      "originalName": "spine_88.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 6827,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.898Z",
+      "filepath": "/uploads/spine_88.jpg"
+    },
+    {
+      "id": "cd5306d9-d3e3-42e0-9366-72b2656e18aa",
+      "filename": "spine_89.jpg",
+      "originalName": "spine_89.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5085,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-17T13:08:56.898Z",
+      "filepath": "/uploads/spine_89.jpg"
+    },
+    {
+      "id": "b4756d01-5219-4932-971f-10be2f038603",
+      "filename": "spine_90.jpg",
+      "originalName": "spine_90.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5203,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-26T13:08:56.898Z",
+      "filepath": "/uploads/spine_90.jpg"
+    },
+    {
+      "id": "e060cd25-4139-409a-8dbb-e33d5b41d058",
+      "filename": "spine_91.jpg",
+      "originalName": "spine_91.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 14062,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-23T13:08:56.899Z",
+      "filepath": "/uploads/spine_91.jpg"
+    },
+    {
+      "id": "d56f13bc-0e66-4921-87d0-7653989c129f",
+      "filename": "spine_92.jpg",
+      "originalName": "spine_92.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 8556,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-18T13:08:56.899Z",
+      "filepath": "/uploads/spine_92.jpg"
+    },
+    {
+      "id": "2445f41a-220a-4102-a34f-31bb5f1d1658",
+      "filename": "spine_93.jpg",
+      "originalName": "spine_93.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 7769,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-16T13:08:56.899Z",
+      "filepath": "/uploads/spine_93.jpg"
+    },
+    {
+      "id": "f6cfac6b-eac0-4729-801d-cb47423eeed1",
+      "filename": "spine_94.jpg",
+      "originalName": "spine_94.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5562,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.899Z",
+      "filepath": "/uploads/spine_94.jpg"
+    },
+    {
+      "id": "0aef650b-09ac-48d5-8db6-9b1367bb7171",
+      "filename": "spine_95.jpg",
+      "originalName": "spine_95.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5135,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-27T13:08:56.899Z",
+      "filepath": "/uploads/spine_95.jpg"
+    },
+    {
+      "id": "4f03415f-fc16-43a1-8167-0dc6cdb55f09",
+      "filename": "spine_96.jpg",
+      "originalName": "spine_96.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 11424,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-28T13:08:56.899Z",
+      "filepath": "/uploads/spine_96.jpg"
+    },
+    {
+      "id": "33059496-11be-436d-b9a1-f642e18c8d96",
+      "filename": "spine_97.jpg",
+      "originalName": "spine_97.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5879,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-22T13:08:56.899Z",
+      "filepath": "/uploads/spine_97.jpg"
+    },
+    {
+      "id": "1936558b-03a9-4868-a864-0415cb019de3",
+      "filename": "spine_98.jpg",
+      "originalName": "spine_98.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5393,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.899Z",
+      "filepath": "/uploads/spine_98.jpg"
+    },
+    {
+      "id": "d29eac6e-5be4-4740-9723-ccf7285925d4",
+      "filename": "spine_99.jpg",
+      "originalName": "spine_99.jpg",
+      "categoryId": "4610a73d-25b5-4fa0-a153-c0eb14fa7a73",
+      "categoryName": "Spine X-Ray",
+      "tags": [
+        "spine x-ray",
+        "X-ray"
+      ],
+      "size": 5635,
+      "mimetype": "image/jpg",
+      "width": 512,
+      "height": 512,
+      "uploadedAt": "2026-02-15T13:08:56.899Z",
+      "filepath": "/uploads/spine_99.jpg"
+    },
+    {
+      "id": "e3349852-f23c-45a9-988f-7d83c7502027",
+      "filename": "1772284423579-4020fc21-Screenshot 2026-02-28 184319.png",
+      "originalName": "Screenshot 2026-02-28 184319.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [],
+      "size": 255448,
+      "mimetype": "image/png",
+      "width": 0,
+      "height": 0,
+      "uploadedAt": "2026-02-28T13:13:43.592Z",
+      "filepath": "/uploads/1772284423579-4020fc21-Screenshot 2026-02-28 184319.png"
+    },
+    {
+      "id": "f3c2f1d9-7e4f-4ae4-b714-f0ded92a990d",
+      "filename": "1772284606291-8b063880-Screenshot 2026-02-28 184319.png",
+      "originalName": "Screenshot 2026-02-28 184319.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [],
+      "size": 255448,
+      "mimetype": "image/png",
+      "width": 0,
+      "height": 0,
+      "uploadedAt": "2026-02-28T13:16:46.295Z",
+      "filepath": "/uploads/1772284606291-8b063880-Screenshot 2026-02-28 184319.png"
+    },
+    {
+      "id": "b0ebae60-d769-40bc-9d61-a675d4c83cb8",
+      "filename": "1772284978914-1a650d80-Screenshot 2026-02-28 184319.png",
+      "originalName": "Screenshot 2026-02-28 184319.png",
+      "categoryId": "20984ef8-a473-4020-9a81-1f82b4dd187d",
+      "categoryName": "Skull",
+      "tags": [],
+      "size": 255448,
+      "mimetype": "image/png",
+      "width": 0,
+      "height": 0,
+      "uploadedAt": "2026-02-28T13:22:58.922Z",
+      "filepath": "/uploads/1772284978914-1a650d80-Screenshot 2026-02-28 184319.png"
+    }
+  ]
+}
